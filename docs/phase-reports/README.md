@@ -22,3 +22,7 @@ tests and 19 browser tests; the reported seven-day/two-person request now includ
 
 Follow-up: [PDF export verification](pdf-export-verification.md) — 201 Python tests,
 19 browser tests, authorized binary PDF download and documented future requests.
+
+Follow-up: [Fresh local live API verification](live-api-verification.md) — eight
+deployment-profile scenarios with passing real-provider evidence, original-profile
+smoke, restart recovery and a retained quota failure/retry. Hosted acceptance is open.

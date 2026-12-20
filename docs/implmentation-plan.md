@@ -6,6 +6,7 @@
 **Technical design:** [architecture.md](architecture.md).  
 **Data strategy:** [research.md](research.md).  
 **Phase 1 collection:** [phase-1-data-collection-plan.md](phase-1-data-collection-plan.md).  
+**Latest real-provider validation:** [Live UI/API checks and recovery](phase-reports/live-api-verification.md).
 **Future feature requests:** [Currency, current events, weather and maps](feature-requests.md).
 **Frontend:** [ui-ux.md](ui-ux.md), [DESIGN.md](DESIGN.md), and [design-preview.html](design-preview.html).
 **Runtime walkthrough and sequence diagrams:** [playbook.md](playbook.md).

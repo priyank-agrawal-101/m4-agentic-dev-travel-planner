@@ -215,11 +215,17 @@ independent destination/reviewer clients on the main provider:
 .venv/bin/python scripts/check_phase6.py --live --main-provider-roles --case AC-03 --export-dir data/runtime/phase-6-retry
 ```
 
-Successful four-/one-/seven-day samples used three calls and took 2.1–2.8 seconds,
+Earlier Phase 6 four-/one-/seven-day library samples used three calls and took 2.1–2.8 seconds,
 including a later isolated seven-day retry. Original reviewer timeouts and a quota
 failure remain recorded. These are small live samples, not a throughput guarantee.
 The flag preserves `.env`; omit it to evaluate the original provider configuration.
 Results, timings and event evidence are written under ignored `data/runtime/`.
+
+Fresh [live API verification](docs/phase-reports/live-api-verification.md) now covers
+eight real-provider UI/API scenarios, stored-result/clarification recovery after
+restart, exports and session isolation. One quota failure passed an isolated retry;
+the failure record is retained. Use the [live testing guide](docs/live-api-testing.md)
+to replay the isolated app on **http://localhost:3066**.
 
 `Dockerfile`, `requirements-runtime.lock` and `railway.json` prepare one persistent
 backend replica. The server honors `HOST`/`PORT`; readiness verifies writable storage
@@ -317,6 +323,7 @@ It is generated from the actual FastAPI handlers. See the
 - [Phase 4 verification](docs/phase-reports/phase-4-verification.md) — durable authorized backend; 187 tests at phase close
 - [Phase 5 verification](docs/phase-reports/phase-5-verification.md) — connected web application, browser checks and integrated live evidence
 - [Phase 6 verification](docs/phase-reports/phase-6-verification.md) — acceptance, measured live checks and hosting status
+- [Fresh live API verification](docs/phase-reports/live-api-verification.md) — real providers, recovery and observed quota limits
 - [Saved handoff](docs/handoff.md) — current implementation and deferred live/hosting work
 - [PDF export verification](docs/phase-reports/pdf-export-verification.md) — printable stored itinerary and download checks
 - [Future feature requests](docs/feature-requests.md) — currency, current events, weather and maps

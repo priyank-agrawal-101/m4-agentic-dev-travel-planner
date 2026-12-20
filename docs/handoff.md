@@ -27,9 +27,11 @@ package build. See [phase reports](phase-reports/README.md) for detailed evidenc
 
 ## Deferred work
 
-The newly requested round of live API testing was paused before making any provider
-calls. Earlier live results and provider failures remain historical evidence in the
-phase reports; they do not claim a fresh live pre-deployment pass.
+Fresh local real-provider testing is now complete. Eight deployment-profile scenarios
+have passing evidence across the main evaluation and one isolated quota retry; the
+original profile also passed its smoke test. See
+[live API verification](phase-reports/live-api-verification.md) and
+[replay instructions](live-api-testing.md). Hosted verification remains pending.
 
 Hosting verification remains pending after Railway renewal. The Vercel project and
 runtime/deployment configuration exist. Use the

@@ -91,3 +91,7 @@ browser suite, or omit `--browser` for the non-browser matrix.
 Do not paste private environment files into browser code. The frontend proxy owns
 session signing; `/v1` backend endpoints require its trusted headers, so direct
 unauthenticated calls to private endpoints should be denied.
+
+For the fresh real-provider pre-deployment matrix, use the isolated app/commands in
+[live-api-testing.md](live-api-testing.md). [Live API verification](phase-reports/live-api-verification.md)
+records the successful flows and observed provider limits.
