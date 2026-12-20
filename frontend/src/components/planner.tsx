@@ -13,6 +13,7 @@ import styles from "./planner.module.css";
 export function Planner() {
   const planner = usePlanner();
   const itineraryRef = useRef<HTMLElement>(null);
+  const [hasInputs, setHasInputs] = useState(false);
   const [detail, setDetail] = useState<Detail>(),
     [exportError, setExportError] = useState("");
   const working = [
@@ -21,6 +22,7 @@ export function Planner() {
     "running",
     "clarification_required",
   ].includes(planner.phase);
+  const showItinerary = hasInputs || working || Boolean(planner.result);
   return (
     <div className={styles.container}>
       <header className={styles.header}>
@@ -112,6 +114,7 @@ export function Planner() {
           </p>
         )}
         <TripForm
+          onHasInputsChange={setHasInputs}
           disabled={
             !planner.mode ||
             working ||
@@ -130,13 +133,15 @@ export function Planner() {
           }
           onSubmit={async (input) => {
             const submission = planner.submit(input);
-            itineraryRef.current?.focus({ preventScroll: true });
-            itineraryRef.current?.scrollIntoView({
-              behavior: window.matchMedia("(prefers-reduced-motion: reduce)")
-                .matches
-                ? "auto"
-                : "smooth",
-              block: "start",
+            requestAnimationFrame(() => {
+              itineraryRef.current?.focus({ preventScroll: true });
+              itineraryRef.current?.scrollIntoView({
+                behavior: window.matchMedia("(prefers-reduced-motion: reduce)")
+                  .matches
+                  ? "auto"
+                  : "smooth",
+                block: "start",
+              });
             });
             await submission;
           }}
@@ -147,6 +152,7 @@ export function Planner() {
           className={styles.itinerary}
           aria-label="Your itinerary"
           tabIndex={-1}
+          hidden={!showItinerary}
         >
           {planner.status?.clarification_questions?.length &&
           (planner.phase === "clarification_required" ||

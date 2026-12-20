@@ -196,3 +196,11 @@ flows, focus return, preference clarification, recovery, errors, sessions, missi
 evidence, long names and all four viewport widths. See
 [Phase 5 verification](phase-reports/phase-5-verification.md) for current evidence.
 Hosted and full screen-reader verification remain separate release work.
+
+## Initial workspace visibility
+
+On a fresh visit, hide the empty "Made around your brief" itinerary panel and
+"A budget you can understand" panel until the traveler enters or selects any trip
+details. Use example also reveals them. Opening optional controls alone does not
+count as input. Do not reserve a blank full-height itinerary area while it is hidden.
+Keep active planning, clarification and stored results visible during recovery.

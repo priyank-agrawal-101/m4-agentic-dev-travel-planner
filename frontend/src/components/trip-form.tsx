@@ -1,5 +1,5 @@
 "use client";
-import { useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import type { Interest, Schemas, StartRequest } from "@/lib/contracts";
 import styles from "./planner.module.css";
 
@@ -43,14 +43,22 @@ export function TripForm({
   disabled,
   label,
   onSubmit,
+  onHasInputsChange,
 }: {
   disabled: boolean;
   label: string;
   onSubmit: (body: Omit<StartRequest, "submission_id">) => Promise<void>;
+  onHasInputsChange: (hasInputs: boolean) => void;
 }) {
   const [draft, setDraft] = useState<Draft>(empty),
     [errors, setErrors] = useState<Record<string, string>>({}),
     [showExample, setShowExample] = useState(false);
+  const hasInputs = Object.values(draft).some((value) =>
+    Array.isArray(value) ? value.length > 0 : value.trim().length > 0,
+  );
+  useEffect(() => {
+    onHasInputsChange(hasInputs);
+  }, [hasInputs, onHasInputsChange]);
   const change = (key: keyof Draft, value: string) =>
     setDraft((prior) => ({ ...prior, [key]: value }));
   function fillExample() {

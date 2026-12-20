@@ -61,6 +61,11 @@ Use HTTPS for hosted origins. Both secrets remain server-only; never add them to
 
 ## State and recovery
 
+A fresh page shows the trip form without the empty itinerary/budget panels or
+reserved itinerary space. Those panels appear after any nonblank input, an interest
+selection, or Use example. Clearing the draft hides them again when there is no
+active plan or stored result. Active planning and refresh recovery remain visible.
+
 Submitting a valid trip brief scrolls to the planning/itinerary region and moves
 keyboard focus there. The region remains stable while planning becomes a result.
 Scrolling is smooth unless the browser requests reduced motion. Validation errors
