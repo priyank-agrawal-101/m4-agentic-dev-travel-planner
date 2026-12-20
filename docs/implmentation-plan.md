@@ -277,15 +277,16 @@ follow-ups. Bounded live checks and measured provider failures/retries are
 recorded in [Phase 6 verification](phase-reports/phase-6-verification.md). The current
 catalog supports the matrix without expansion. Backend runtime/storage configuration
 and the Vercel project are prepared; actual hosted verification remains open. Railway
-rejected project creation because the account trial expired. See [hosting and
-operations](deployment.md) for the exact blocker and continuation commands.
+rejected project creation because the account trial expired. Follow the
+[final Railway and Vercel deployment plan](deployment-plan.md) for setup, hosted
+acceptance and promotion, and [operations](deployment.md) for backup and rollback.
 
 ### Tasks
 
 - [x] **P6-01:** Expand the reviewed catalog only where necessary for the full 1–7-day acceptance cases and meaningful preference/budget alternatives.
 - [x] **P6-02:** Run the acceptance matrix below with deterministic providers, followed by bounded live evaluation of representative requests.
 - [x] **P6-03:** Measure node latency, model-call count, revisions, fallback count, and final status. Tune bottlenecks or prompts against observed failures, not speculative performance concerns.
-- [x] **P6-04:** Add backend runtime/deployment configuration, migrations, readiness, persistent storage, cleanup, and recovery documentation. Railway is a candidate; exact host configuration remains a deployment decision.
+- [x] **P6-04:** Add backend runtime/deployment configuration, migrations, readiness, persistent storage, cleanup, and recovery documentation. The final plan targets Railway; actual hosted build, volume and recovery verification remain pending.
 - [ ] **P6-05:** **Partially configured:** the Vercel project, frontend root/Node/build settings and separate sensitive Production/Preview secrets exist; backend URLs and exact origins await hosting. Configure Vercel's frontend project/root, short proxy requests, server-only secrets, and preview/production separation. The frontend must not initialize SQLite, load LLM keys, or run the Python graph.
 - [ ] **P6-06:** Verify hosted start/status/resume/export, session isolation, persistent backend restart, and optional-data-disabled operation before promoting a release.
 - [x] **P6-07:** Record supported flows, known limitations, measured checks, run/setup commands, and demo instructions in the README and a concise verification report.
@@ -394,4 +395,4 @@ Missing optional providers must not block required implementation. Do not invent
 
 The project is complete when a user can submit a Dubai request through the Vercel frontend, see the five roles collaborating, clarify essential requirements, inspect a practical source-aware itinerary and AED budget, observe a real violation being corrected, and export the stored result. Unresolved constraints remain explicit; requests and results stay session-owned; baseline planning uses the local catalog; and hosted recovery works independently of browser connection lifetime.
 
-**Next implementation action:** unblock Railway billing or choose another persistent Python host, finish P6-05 URL/origin configuration, and execute P6-06 on the actual deployment before promotion. Local implementation and acceptance evidence are in [Phase 6 verification](phase-reports/phase-6-verification.md).
+**Next implementation action:** unblock Railway billing, follow the [final deployment plan](deployment-plan.md), finish P6-05 URL/origin configuration, and execute P6-06 on the actual deployment before promotion. Local implementation and acceptance evidence are in [Phase 6 verification](phase-reports/phase-6-verification.md).

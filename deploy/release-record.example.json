@@ -1,8 +1,10 @@
 {
   "environment": "production",
+  "git_commit_sha": null,
   "schema_version": "1.1.0",
   "dataset_version": "dubai-seed-2026-12-19.1",
   "frontend_origin": null,
+  "acceptance_frontend_origin": null,
   "backend_origin": null,
   "railway_project_id": null,
   "railway_service_id": null,
@@ -12,6 +14,9 @@
   "deployment_before_restart": null,
   "deployment_after_restart": null,
   "vercel_deployment_url": null,
+  "acceptance_vercel_deployment_url": null,
+  "production_candidate_url": null,
+  "previous_verified_production_deployment_url": null,
   "local_acceptance": {
     "python_tests": 201,
     "browser_tests": 19,
@@ -21,8 +26,11 @@
   "hosted_restart_evidence_path": null,
   "hosted_revision_evidence_path": null,
   "hosted_inflight_recovery_evidence_path": null,
+  "production_seed_evidence_path": null,
+  "backup_reference": null,
   "hosted_checks_passed": false,
   "promoted": false,
+  "production_verified": false,
   "verified_at_utc": null,
   "notes": []
 }

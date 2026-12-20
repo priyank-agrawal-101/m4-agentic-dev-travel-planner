@@ -242,12 +242,13 @@ The four requested future features are documented in
 [feature-requests.md](docs/feature-requests.md): USD/INR currency switching, current
 events search, weather/temperature and map visualization. They remain deferred.
 
-The [manual deployment checklist](deploy/MANUAL-DEPLOYMENT.md) and prepared private
+The [final Railway and Vercel deployment plan](docs/deployment-plan.md),
+[manual checklist](deploy/MANUAL-DEPLOYMENT.md) and prepared private
 Production/Preview packs support deployment after Railway renewal. Regenerate/check
 the packs with `scripts/prepare_deployment.py` once the exact URLs are known.
 
-The [hosting guide](docs/deployment.md) covers exact origins, volume setup, migrations,
-backup/cleanup, preview isolation, deployment and promotion. From `frontend/`, the
+The [operations guide](docs/deployment.md) covers readiness, migrations,
+backup/cleanup, recovery, rollback and troubleshooting. From `frontend/`, the
 replay command for a configured hosted origin is:
 
 ```sh
@@ -327,7 +328,8 @@ It is generated from the actual FastAPI handlers. See the
 - [Saved handoff](docs/handoff.md) — current implementation and deferred live/hosting work
 - [PDF export verification](docs/phase-reports/pdf-export-verification.md) — printable stored itinerary and download checks
 - [Future feature requests](docs/feature-requests.md) — currency, current events, weather and maps
-- [Hosting and operations](docs/deployment.md) — deployment, persistence, recovery and promotion
+- [Final deployment plan](docs/deployment-plan.md) — Railway/Vercel instructions, hosted acceptance and promotion
+- [Hosting operations](docs/deployment.md) — persistence, backups, recovery, rollback and troubleshooting
 - [Curated catalog and access](data/curated/README.md)
 - [Phase reports](docs/phase-reports/README.md)
 - [Phase 1 data collection plan](docs/phase-1-data-collection-plan.md)
@@ -344,4 +346,4 @@ rejected backend project creation because the account trial expired. No frontend
 release has been promoted. CrewAI and paid Google Maps APIs remain excluded.
 
 See [Phase 6 verification](docs/phase-reports/phase-6-verification.md) and
-[hosting and operations](docs/deployment.md) for evidence and continuation steps.
+[final deployment plan](docs/deployment-plan.md) for evidence and continuation steps.

@@ -1,6 +1,7 @@
 # Deployment handoff
 
-Start with [the manual checklist](MANUAL-DEPLOYMENT.md) after renewing Railway.
+Start with the [final Railway and Vercel deployment plan](../docs/deployment-plan.md).
+Use [the manual checklist](MANUAL-DEPLOYMENT.md) during setup after renewing Railway.
 The [operations guide](../docs/deployment.md) covers persistence and recovery.
 
 | File | Purpose |

@@ -129,7 +129,8 @@ backend URL/origin settings and actual deployment await Railway billing.
 
 `vercel.json` gives the proxy a 15-second function limit; each backend request times
 out after eight seconds. Only starts/resume enqueue work. See the
-[hosting guide](../docs/deployment.md) for exact origin/preview isolation and promotion.
+[final deployment plan](../docs/deployment-plan.md) for exact origin/preview isolation
+and promotion, and [operations](../docs/deployment.md) for backup and rollback.
 
 After a configured deployment, run the real browser/proxy acceptance, then repeat
 read-only verification after restarting the backend with its volume intact:
