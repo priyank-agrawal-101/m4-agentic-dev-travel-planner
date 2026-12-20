@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.1.0",
+  "dataset_version": "dubai-seed-2026-12-19.1",
+  "records": [
+    {
+      "option_id": "stay_bur_dubai",
+      "area_id": "bur_dubai",
+      "name": "Bur Dubai area room allowance",
+      "nightly_price_id": "room_bur_dubai",
+      "max_guests_per_room": 2,
+      "fee_price_ids": [
+        "room_fees_bur_dubai"
+      ],
+      "fee_assumptions": [
+        "Room-only provisional envelope; reserve for unknown mandatory charges is separate.",
+        "No named property booking or price guarantee."
+      ]
+    },
+    {
+      "option_id": "stay_deira",
+      "area_id": "deira",
+      "name": "Deira area room allowance",
+      "nightly_price_id": "room_deira",
+      "max_guests_per_room": 2,
+      "fee_price_ids": [
+        "room_fees_deira"
+      ],
+      "fee_assumptions": [
+        "Room-only provisional envelope; reserve for unknown mandatory charges is separate.",
+        "No named property booking or price guarantee."
+      ]
+    },
+    {
+      "option_id": "stay_al_barsha",
+      "area_id": "al_barsha",
+      "name": "Al Barsha area room allowance",
+      "nightly_price_id": "room_al_barsha",
+      "max_guests_per_room": 2,
+      "fee_price_ids": [
+        "room_fees_al_barsha"
+      ],
+      "fee_assumptions": [
+        "Room-only provisional envelope; reserve for unknown mandatory charges is separate.",
+        "No named property booking or price guarantee."
+      ]
+    },
+    {
+      "option_id": "stay_downtown",
+      "area_id": "downtown",
+      "name": "Downtown area room allowance",
+      "nightly_price_id": "room_downtown",
+      "max_guests_per_room": 2,
+      "fee_price_ids": [
+        "room_fees_downtown"
+      ],
+      "fee_assumptions": [
+        "Room-only provisional envelope; reserve for unknown mandatory charges is separate.",
+        "No named property booking or price guarantee."
+      ]
+    }
+  ]
+}

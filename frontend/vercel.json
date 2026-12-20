@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "buildCommand": "npm run typecheck && npm run build",
+  "installCommand": "npm ci",
+  "functions": { "src/app/api/v1/[...path]/route.ts": { "maxDuration": 15 } }
+}

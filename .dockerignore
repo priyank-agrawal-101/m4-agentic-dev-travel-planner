@@ -1,0 +1,14 @@
+*
+!Dockerfile
+!requirements-runtime.lock
+!pyproject.toml
+!README.md
+!MANIFEST.in
+!src/
+!src/**
+!data/
+!data/curated/
+!data/curated/**
+**/__pycache__/
+**/*.pyc
+**/*.egg-info/

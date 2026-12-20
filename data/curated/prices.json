@@ -1,0 +1,1266 @@
+{
+  "schema_version": "1.1.0",
+  "dataset_version": "dubai-seed-2026-12-19.1",
+  "records": [
+    {
+      "price_id": "entry_al_fahidi",
+      "amount": {
+        "low": "0.00",
+        "high": "0.00"
+      },
+      "basis": "per_person",
+      "category": "activities",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_al_fahidi"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "conditions": [],
+      "applicability": {
+        "product": "Free public access; paid facilities and purchases excluded"
+      }
+    },
+    {
+      "price_id": "entry_kite_beach",
+      "amount": {
+        "low": "0.00",
+        "high": "0.00"
+      },
+      "basis": "per_person",
+      "category": "activities",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_kite_beach"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "conditions": [],
+      "applicability": {
+        "product": "Free public access; paid facilities and purchases excluded"
+      }
+    },
+    {
+      "price_id": "entry_sunset_beach",
+      "amount": {
+        "low": "0.00",
+        "high": "0.00"
+      },
+      "basis": "per_person",
+      "category": "activities",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_sunset_beach"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "conditions": [],
+      "applicability": {
+        "product": "Free public access; paid facilities and purchases excluded"
+      }
+    },
+    {
+      "price_id": "entry_fountain",
+      "amount": {
+        "low": "0.00",
+        "high": "0.00"
+      },
+      "basis": "per_person",
+      "category": "activities",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_fountain"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "conditions": [],
+      "applicability": {
+        "product": "Free public access; paid facilities and purchases excluded"
+      }
+    },
+    {
+      "price_id": "entry_al_seef",
+      "amount": {
+        "low": "0.00",
+        "high": "0.00"
+      },
+      "basis": "per_person",
+      "category": "activities",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_al_seef"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Self-guided pedestrian sightseeing with no purchased goods or ticketed attraction admission.",
+        "assumptions": [
+          "Explicit zero expense for walking only; source does not verify every facility admission fee."
+        ]
+      },
+      "conditions": [
+        "Explicit zero expense for walking only; source does not verify every facility admission fee."
+      ],
+      "applicability": {
+        "product": "Walk-only planning estimate; no purchased admission"
+      }
+    },
+    {
+      "price_id": "entry_souk_bahar",
+      "amount": {
+        "low": "0.00",
+        "high": "0.00"
+      },
+      "basis": "per_person",
+      "category": "activities",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_souk_bahar"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Self-guided pedestrian sightseeing with no purchased goods or ticketed attraction admission.",
+        "assumptions": [
+          "Explicit zero expense for walking only; source does not verify every facility admission fee."
+        ]
+      },
+      "conditions": [
+        "Explicit zero expense for walking only; source does not verify every facility admission fee."
+      ],
+      "applicability": {
+        "product": "Walk-only planning estimate; no purchased admission"
+      }
+    },
+    {
+      "price_id": "entry_dubai_mall",
+      "amount": {
+        "low": "0.00",
+        "high": "0.00"
+      },
+      "basis": "per_person",
+      "category": "activities",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_dubai_mall"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Self-guided pedestrian sightseeing with no purchased goods or ticketed attraction admission.",
+        "assumptions": [
+          "Explicit zero expense for walking only; source does not verify every facility admission fee."
+        ]
+      },
+      "conditions": [
+        "Explicit zero expense for walking only; source does not verify every facility admission fee."
+      ],
+      "applicability": {
+        "product": "Walk-only planning estimate; no purchased admission"
+      }
+    },
+    {
+      "price_id": "entry_shindagha",
+      "amount": {
+        "low": "50.00",
+        "high": "50.00"
+      },
+      "basis": "per_person",
+      "category": "activities",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_shindagha"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "conditions": [],
+      "applicability": {
+        "product": "Individual online admission; group and student concessions excluded",
+        "adult_only": true
+      }
+    },
+    {
+      "price_id": "entry_etihad",
+      "amount": {
+        "low": "25.00",
+        "high": "25.00"
+      },
+      "basis": "per_person",
+      "category": "activities",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_etihad"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "conditions": [],
+      "applicability": {
+        "product": "Individual museum admission; group and student concessions excluded",
+        "adult_only": true
+      }
+    },
+    {
+      "price_id": "entry_mosque",
+      "amount": {
+        "low": "55.00",
+        "high": "55.00"
+      },
+      "basis": "per_person",
+      "category": "activities",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_mosque"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "conditions": [],
+      "applicability": {
+        "product": "Public mosque visit including light refreshments and Majlis activities"
+      }
+    },
+    {
+      "price_id": "dish_eggs_toast",
+      "amount": {
+        "low": "22.00",
+        "high": "22.00"
+      },
+      "basis": "per_meal",
+      "category": "food",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_al_fanar_menu"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "conditions": [],
+      "applicability": {
+        "product": "Al Fanar Al Barsha Pond Park: Scrambled eggs on toast; item only, fees/drinks not verified"
+      }
+    },
+    {
+      "price_id": "dish_shakshooka",
+      "amount": {
+        "low": "42.00",
+        "high": "42.00"
+      },
+      "basis": "per_meal",
+      "category": "food",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_al_fanar_menu"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "conditions": [],
+      "applicability": {
+        "product": "Al Fanar Al Barsha Pond Park: Shakshooka; item only, fees/drinks not verified"
+      }
+    },
+    {
+      "price_id": "dish_salad",
+      "amount": {
+        "low": "38.00",
+        "high": "38.00"
+      },
+      "basis": "per_meal",
+      "category": "food",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_al_fanar_menu"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "conditions": [],
+      "applicability": {
+        "product": "Al Fanar Al Barsha Pond Park: Al Fanar salad; item only, fees/drinks not verified"
+      }
+    },
+    {
+      "price_id": "dish_sea_bream",
+      "amount": {
+        "low": "82.00",
+        "high": "82.00"
+      },
+      "basis": "per_meal",
+      "category": "food",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_al_fanar_menu"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "conditions": [],
+      "applicability": {
+        "product": "Al Fanar Al Barsha Pond Park: Grilled sea bream with bread or rice; item only, fees/drinks not verified"
+      }
+    },
+    {
+      "price_id": "dish_biryani",
+      "amount": {
+        "low": "78.00",
+        "high": "78.00"
+      },
+      "basis": "per_meal",
+      "category": "food",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_al_fanar_menu"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "conditions": [],
+      "applicability": {
+        "product": "Al Fanar Al Barsha Pond Park: Shrimp biryani; item only, fees/drinks not verified"
+      }
+    },
+    {
+      "price_id": "dish_legaimat",
+      "amount": {
+        "low": "28.00",
+        "high": "28.00"
+      },
+      "basis": "per_meal",
+      "category": "food",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_al_fanar_menu"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "conditions": [],
+      "applicability": {
+        "product": "Al Fanar Al Barsha Pond Park: Legaimat dessert; item only, fees/drinks not verified"
+      }
+    },
+    {
+      "price_id": "meal_breakfast_simple",
+      "amount": {
+        "low": "32.00",
+        "high": "51.00"
+      },
+      "basis": "per_meal",
+      "category": "food",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_al_fanar_menu"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Named Al Barsha Pond Park menu subtotal + AED 10–20 beverage allowance; upper bound adds a 20% provisional fee margin, rounded up to the next AED.",
+        "assumptions": [
+          "Menu subtotal is dated; drink allowance and fee margin are editorial, not published charges.",
+          "Other vendors and branches are not verified by this allowance."
+        ]
+      },
+      "conditions": [
+        "Menu subtotal is dated; drink allowance and fee margin are editorial, not published charges.",
+        "Other vendors and branches are not verified by this allowance."
+      ],
+      "applicability": {
+        "product": "Breakfast: eggs on toast; complete-meal planning allowance"
+      }
+    },
+    {
+      "price_id": "meal_breakfast_full",
+      "amount": {
+        "low": "52.00",
+        "high": "75.00"
+      },
+      "basis": "per_meal",
+      "category": "food",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_al_fanar_menu"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Named Al Barsha Pond Park menu subtotal + AED 10–20 beverage allowance; upper bound adds a 20% provisional fee margin, rounded up to the next AED.",
+        "assumptions": [
+          "Menu subtotal is dated; drink allowance and fee margin are editorial, not published charges.",
+          "Other vendors and branches are not verified by this allowance."
+        ]
+      },
+      "conditions": [
+        "Menu subtotal is dated; drink allowance and fee margin are editorial, not published charges.",
+        "Other vendors and branches are not verified by this allowance."
+      ],
+      "applicability": {
+        "product": "Breakfast: shakshooka; complete-meal planning allowance"
+      }
+    },
+    {
+      "price_id": "meal_lunch_light",
+      "amount": {
+        "low": "73.00",
+        "high": "100.00"
+      },
+      "basis": "per_meal",
+      "category": "food",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_al_fanar_menu"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Named Al Barsha Pond Park menu subtotal + AED 10–20 beverage allowance; upper bound adds a 20% provisional fee margin, rounded up to the next AED.",
+        "assumptions": [
+          "Menu subtotal is dated; drink allowance and fee margin are editorial, not published charges.",
+          "Other vendors and branches are not verified by this allowance."
+        ]
+      },
+      "conditions": [
+        "Menu subtotal is dated; drink allowance and fee margin are editorial, not published charges.",
+        "Other vendors and branches are not verified by this allowance."
+      ],
+      "applicability": {
+        "product": "Lunch: salad AED 38 + lentil soup AED 25; complete-meal planning allowance"
+      }
+    },
+    {
+      "price_id": "meal_lunch_full",
+      "amount": {
+        "low": "88.00",
+        "high": "118.00"
+      },
+      "basis": "per_meal",
+      "category": "food",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_al_fanar_menu"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Named Al Barsha Pond Park menu subtotal + AED 10–20 beverage allowance; upper bound adds a 20% provisional fee margin, rounded up to the next AED.",
+        "assumptions": [
+          "Menu subtotal is dated; drink allowance and fee margin are editorial, not published charges.",
+          "Other vendors and branches are not verified by this allowance."
+        ]
+      },
+      "conditions": [
+        "Menu subtotal is dated; drink allowance and fee margin are editorial, not published charges.",
+        "Other vendors and branches are not verified by this allowance."
+      ],
+      "applicability": {
+        "product": "Lunch: shrimp biryani; complete-meal planning allowance"
+      }
+    },
+    {
+      "price_id": "meal_dinner_simple",
+      "amount": {
+        "low": "92.00",
+        "high": "123.00"
+      },
+      "basis": "per_meal",
+      "category": "food",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_al_fanar_menu"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Named Al Barsha Pond Park menu subtotal + AED 10–20 beverage allowance; upper bound adds a 20% provisional fee margin, rounded up to the next AED.",
+        "assumptions": [
+          "Menu subtotal is dated; drink allowance and fee margin are editorial, not published charges.",
+          "Other vendors and branches are not verified by this allowance."
+        ]
+      },
+      "conditions": [
+        "Menu subtotal is dated; drink allowance and fee margin are editorial, not published charges.",
+        "Other vendors and branches are not verified by this allowance."
+      ],
+      "applicability": {
+        "product": "Dinner: sea bream with bread or rice; complete-meal planning allowance"
+      }
+    },
+    {
+      "price_id": "meal_dinner_full",
+      "amount": {
+        "low": "120.00",
+        "high": "156.00"
+      },
+      "basis": "per_meal",
+      "category": "food",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_al_fanar_menu"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Named Al Barsha Pond Park menu subtotal + AED 10–20 beverage allowance; upper bound adds a 20% provisional fee margin, rounded up to the next AED.",
+        "assumptions": [
+          "Menu subtotal is dated; drink allowance and fee margin are editorial, not published charges.",
+          "Other vendors and branches are not verified by this allowance."
+        ]
+      },
+      "conditions": [
+        "Menu subtotal is dated; drink allowance and fee margin are editorial, not published charges.",
+        "Other vendors and branches are not verified by this allowance."
+      ],
+      "applicability": {
+        "product": "Dinner: sea bream AED 82 + Legaimat AED 28; complete-meal planning allowance"
+      }
+    },
+    {
+      "price_id": "room_bur_dubai",
+      "amount": {
+        "low": "180.00",
+        "high": "320.00"
+      },
+      "basis": "per_room_night",
+      "category": "accommodation",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_premier_rooms",
+          "src_premier_directory"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Declared one-double-room planning envelope: base AED 200/night × area factors; broad low/high limits are scenario assumptions, not observed hotel rates.",
+        "assumptions": [
+          "One room accommodates two adults as a planning assumption based on Premier Inn room descriptions.",
+          "No dated availability, quote, breakfast or tax inclusion established."
+        ]
+      },
+      "conditions": [
+        "One room accommodates two adults as a planning assumption based on Premier Inn room descriptions.",
+        "No dated availability, quote, breakfast or tax inclusion established."
+      ],
+      "applicability": {
+        "product": "Area-level room-only allowance, two adults",
+        "max_guests_per_room": 2,
+        "fees_included": false
+      }
+    },
+    {
+      "price_id": "room_fees_bur_dubai",
+      "amount": {
+        "low": "56.00",
+        "high": "84.00"
+      },
+      "basis": "per_room_night",
+      "category": "fees",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Provisional mandatory-charge reserve: 20% of room-only envelope + AED 20 per room-night.",
+        "assumptions": [
+          "20% and AED 20 are planning reserves, not a verified tax rate or tourism levy.",
+          "Confirm actual mandatory charges; contingency does not replace this fee reserve."
+        ]
+      },
+      "conditions": [
+        "20% and AED 20 are planning reserves, not a verified tax rate or tourism levy.",
+        "Confirm actual mandatory charges; contingency does not replace this fee reserve."
+      ],
+      "applicability": {
+        "product": "Unverified hotel mandatory charges: explicit reserve"
+      }
+    },
+    {
+      "price_id": "room_deira",
+      "amount": {
+        "low": "170.00",
+        "high": "300.00"
+      },
+      "basis": "per_room_night",
+      "category": "accommodation",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_premier_rooms",
+          "src_premier_directory"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Declared one-double-room planning envelope: base AED 200/night × area factors; broad low/high limits are scenario assumptions, not observed hotel rates.",
+        "assumptions": [
+          "One room accommodates two adults as a planning assumption based on Premier Inn room descriptions.",
+          "No dated availability, quote, breakfast or tax inclusion established."
+        ]
+      },
+      "conditions": [
+        "One room accommodates two adults as a planning assumption based on Premier Inn room descriptions.",
+        "No dated availability, quote, breakfast or tax inclusion established."
+      ],
+      "applicability": {
+        "product": "Area-level room-only allowance, two adults",
+        "max_guests_per_room": 2,
+        "fees_included": false
+      }
+    },
+    {
+      "price_id": "room_fees_deira",
+      "amount": {
+        "low": "54.00",
+        "high": "80.00"
+      },
+      "basis": "per_room_night",
+      "category": "fees",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Provisional mandatory-charge reserve: 20% of room-only envelope + AED 20 per room-night.",
+        "assumptions": [
+          "20% and AED 20 are planning reserves, not a verified tax rate or tourism levy.",
+          "Confirm actual mandatory charges; contingency does not replace this fee reserve."
+        ]
+      },
+      "conditions": [
+        "20% and AED 20 are planning reserves, not a verified tax rate or tourism levy.",
+        "Confirm actual mandatory charges; contingency does not replace this fee reserve."
+      ],
+      "applicability": {
+        "product": "Unverified hotel mandatory charges: explicit reserve"
+      }
+    },
+    {
+      "price_id": "room_al_barsha",
+      "amount": {
+        "low": "190.00",
+        "high": "340.00"
+      },
+      "basis": "per_room_night",
+      "category": "accommodation",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_premier_rooms",
+          "src_premier_directory"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Declared one-double-room planning envelope: base AED 200/night × area factors; broad low/high limits are scenario assumptions, not observed hotel rates.",
+        "assumptions": [
+          "One room accommodates two adults as a planning assumption based on Premier Inn room descriptions.",
+          "No dated availability, quote, breakfast or tax inclusion established."
+        ]
+      },
+      "conditions": [
+        "One room accommodates two adults as a planning assumption based on Premier Inn room descriptions.",
+        "No dated availability, quote, breakfast or tax inclusion established."
+      ],
+      "applicability": {
+        "product": "Area-level room-only allowance, two adults",
+        "max_guests_per_room": 2,
+        "fees_included": false
+      }
+    },
+    {
+      "price_id": "room_fees_al_barsha",
+      "amount": {
+        "low": "58.00",
+        "high": "88.00"
+      },
+      "basis": "per_room_night",
+      "category": "fees",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Provisional mandatory-charge reserve: 20% of room-only envelope + AED 20 per room-night.",
+        "assumptions": [
+          "20% and AED 20 are planning reserves, not a verified tax rate or tourism levy.",
+          "Confirm actual mandatory charges; contingency does not replace this fee reserve."
+        ]
+      },
+      "conditions": [
+        "20% and AED 20 are planning reserves, not a verified tax rate or tourism levy.",
+        "Confirm actual mandatory charges; contingency does not replace this fee reserve."
+      ],
+      "applicability": {
+        "product": "Unverified hotel mandatory charges: explicit reserve"
+      }
+    },
+    {
+      "price_id": "room_downtown",
+      "amount": {
+        "low": "240.00",
+        "high": "420.00"
+      },
+      "basis": "per_room_night",
+      "category": "accommodation",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_premier_rooms",
+          "src_premier_directory"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Declared one-double-room planning envelope: base AED 200/night × area factors; broad low/high limits are scenario assumptions, not observed hotel rates.",
+        "assumptions": [
+          "One room accommodates two adults as a planning assumption based on Premier Inn room descriptions.",
+          "No dated availability, quote, breakfast or tax inclusion established."
+        ]
+      },
+      "conditions": [
+        "One room accommodates two adults as a planning assumption based on Premier Inn room descriptions.",
+        "No dated availability, quote, breakfast or tax inclusion established."
+      ],
+      "applicability": {
+        "product": "Area-level room-only allowance, two adults",
+        "max_guests_per_room": 2,
+        "fees_included": false
+      }
+    },
+    {
+      "price_id": "room_fees_downtown",
+      "amount": {
+        "low": "68.00",
+        "high": "104.00"
+      },
+      "basis": "per_room_night",
+      "category": "fees",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Provisional mandatory-charge reserve: 20% of room-only envelope + AED 20 per room-night.",
+        "assumptions": [
+          "20% and AED 20 are planning reserves, not a verified tax rate or tourism levy.",
+          "Confirm actual mandatory charges; contingency does not replace this fee reserve."
+        ]
+      },
+      "conditions": [
+        "20% and AED 20 are planning reserves, not a verified tax rate or tourism levy.",
+        "Confirm actual mandatory charges; contingency does not replace this fee reserve."
+      ],
+      "applicability": {
+        "product": "Unverified hotel mandatory charges: explicit reserve"
+      }
+    },
+    {
+      "price_id": "fare_silver_1",
+      "amount": {
+        "low": "3.00",
+        "high": "3.00"
+      },
+      "basis": "per_person",
+      "category": "transport",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_rta_nol"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "conditions": [],
+      "applicability": {
+        "product": "Regular silver journey: one zone"
+      }
+    },
+    {
+      "price_id": "fare_silver_2",
+      "amount": {
+        "low": "5.00",
+        "high": "5.00"
+      },
+      "basis": "per_person",
+      "category": "transport",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_rta_nol"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "conditions": [],
+      "applicability": {
+        "product": "Regular silver journey: two adjacent zones"
+      }
+    },
+    {
+      "price_id": "fare_silver_3",
+      "amount": {
+        "low": "7.50",
+        "high": "7.50"
+      },
+      "basis": "per_person",
+      "category": "transport",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_rta_nol"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "conditions": [],
+      "applicability": {
+        "product": "Regular silver journey: more than two zones"
+      }
+    },
+    {
+      "price_id": "fare_red_1",
+      "amount": {
+        "low": "4.00",
+        "high": "4.00"
+      },
+      "basis": "per_person",
+      "category": "transport",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_rta_nol"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "conditions": [],
+      "applicability": {
+        "product": "Regular red journey: one zone"
+      }
+    },
+    {
+      "price_id": "fare_red_2",
+      "amount": {
+        "low": "6.00",
+        "high": "6.00"
+      },
+      "basis": "per_person",
+      "category": "transport",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_rta_nol"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "conditions": [],
+      "applicability": {
+        "product": "Regular red journey: two adjacent zones"
+      }
+    },
+    {
+      "price_id": "fare_red_3",
+      "amount": {
+        "low": "8.50",
+        "high": "8.50"
+      },
+      "basis": "per_person",
+      "category": "transport",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_rta_nol"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "conditions": [],
+      "applicability": {
+        "product": "Regular red journey: more than two zones"
+      }
+    },
+    {
+      "price_id": "red_ticket_acquisition",
+      "amount": {
+        "low": "2.00",
+        "high": "2.00"
+      },
+      "basis": "per_person",
+      "category": "transport",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_rta_products"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "conditions": [],
+      "applicability": {
+        "product": "nol Red ticket acquisition, excluding fare"
+      }
+    },
+    {
+      "price_id": "silver_noncredit_acquisition",
+      "amount": {
+        "low": "6.00",
+        "high": "6.00"
+      },
+      "basis": "per_person",
+      "category": "transport",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_rta_products"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Published AED 25 Silver purchase minus AED 19 stored fare credit = AED 6 noncredit expense.",
+        "assumptions": [
+          "Budget fare consumption separately; retain AED 25 minimum cash outlay per new card."
+        ]
+      },
+      "conditions": [
+        "Budget fare consumption separately; retain AED 25 minimum cash outlay per new card."
+      ],
+      "applicability": {
+        "product": "Silver card acquisition expense excluding usable credit"
+      }
+    },
+    {
+      "price_id": "taxi_bur_dubai.jumeirah.taxi",
+      "amount": {
+        "low": "35.00",
+        "high": "85.00"
+      },
+      "basis": "per_vehicle",
+      "category": "transport",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual AED 35–85 per-vehicle allowance for a 25–55-minute cross-area trip; deliberately broad and not a tariff calculation.",
+        "assumptions": [
+          "Up to four travelers per vehicle is a planning assumption; book more vehicles for larger parties.",
+          "No live traffic or booking surcharge verification."
+        ]
+      },
+      "conditions": [
+        "Up to four travelers per vehicle is a planning assumption; book more vehicles for larger parties.",
+        "No live traffic or booking surcharge verification."
+      ],
+      "applicability": {
+        "product": "Shared taxi vehicle journey allowance",
+        "max_travelers_per_vehicle": 4
+      }
+    },
+    {
+      "price_id": "taxi_jumeirah.bur_dubai.taxi",
+      "amount": {
+        "low": "35.00",
+        "high": "85.00"
+      },
+      "basis": "per_vehicle",
+      "category": "transport",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual AED 35–85 per-vehicle allowance for a 25–55-minute cross-area trip; deliberately broad and not a tariff calculation.",
+        "assumptions": [
+          "Up to four travelers per vehicle is a planning assumption; book more vehicles for larger parties.",
+          "No live traffic or booking surcharge verification."
+        ]
+      },
+      "conditions": [
+        "Up to four travelers per vehicle is a planning assumption; book more vehicles for larger parties.",
+        "No live traffic or booking surcharge verification."
+      ],
+      "applicability": {
+        "product": "Shared taxi vehicle journey allowance",
+        "max_travelers_per_vehicle": 4
+      }
+    },
+    {
+      "price_id": "taxi_downtown.jumeirah.taxi",
+      "amount": {
+        "low": "35.00",
+        "high": "85.00"
+      },
+      "basis": "per_vehicle",
+      "category": "transport",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual AED 35–85 per-vehicle allowance for a 25–55-minute cross-area trip; deliberately broad and not a tariff calculation.",
+        "assumptions": [
+          "Up to four travelers per vehicle is a planning assumption; book more vehicles for larger parties.",
+          "No live traffic or booking surcharge verification."
+        ]
+      },
+      "conditions": [
+        "Up to four travelers per vehicle is a planning assumption; book more vehicles for larger parties.",
+        "No live traffic or booking surcharge verification."
+      ],
+      "applicability": {
+        "product": "Shared taxi vehicle journey allowance",
+        "max_travelers_per_vehicle": 4
+      }
+    },
+    {
+      "price_id": "taxi_jumeirah.downtown.taxi",
+      "amount": {
+        "low": "35.00",
+        "high": "85.00"
+      },
+      "basis": "per_vehicle",
+      "category": "transport",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual AED 35–85 per-vehicle allowance for a 25–55-minute cross-area trip; deliberately broad and not a tariff calculation.",
+        "assumptions": [
+          "Up to four travelers per vehicle is a planning assumption; book more vehicles for larger parties.",
+          "No live traffic or booking surcharge verification."
+        ]
+      },
+      "conditions": [
+        "Up to four travelers per vehicle is a planning assumption; book more vehicles for larger parties.",
+        "No live traffic or booking surcharge verification."
+      ],
+      "applicability": {
+        "product": "Shared taxi vehicle journey allowance",
+        "max_travelers_per_vehicle": 4
+      }
+    },
+    {
+      "price_id": "taxi_jumeirah.al_barsha.taxi",
+      "amount": {
+        "low": "35.00",
+        "high": "85.00"
+      },
+      "basis": "per_vehicle",
+      "category": "transport",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual AED 35–85 per-vehicle allowance for a 25–55-minute cross-area trip; deliberately broad and not a tariff calculation.",
+        "assumptions": [
+          "Up to four travelers per vehicle is a planning assumption; book more vehicles for larger parties.",
+          "No live traffic or booking surcharge verification."
+        ]
+      },
+      "conditions": [
+        "Up to four travelers per vehicle is a planning assumption; book more vehicles for larger parties.",
+        "No live traffic or booking surcharge verification."
+      ],
+      "applicability": {
+        "product": "Shared taxi vehicle journey allowance",
+        "max_travelers_per_vehicle": 4
+      }
+    },
+    {
+      "price_id": "taxi_al_barsha.jumeirah.taxi",
+      "amount": {
+        "low": "35.00",
+        "high": "85.00"
+      },
+      "basis": "per_vehicle",
+      "category": "transport",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual AED 35–85 per-vehicle allowance for a 25–55-minute cross-area trip; deliberately broad and not a tariff calculation.",
+        "assumptions": [
+          "Up to four travelers per vehicle is a planning assumption; book more vehicles for larger parties.",
+          "No live traffic or booking surcharge verification."
+        ]
+      },
+      "conditions": [
+        "Up to four travelers per vehicle is a planning assumption; book more vehicles for larger parties.",
+        "No live traffic or booking surcharge verification."
+      ],
+      "applicability": {
+        "product": "Shared taxi vehicle journey allowance",
+        "max_travelers_per_vehicle": 4
+      }
+    }
+  ]
+}

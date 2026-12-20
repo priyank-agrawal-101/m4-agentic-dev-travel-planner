@@ -1,0 +1,126 @@
+{
+  "schema_version": "1.1.0",
+  "dataset_version": "dubai-seed-2026-12-19.1",
+  "records": [
+    {
+      "area_id": "bur_dubai",
+      "name": "Bur Dubai",
+      "context": "Heritage and creek cluster; base for Al Fahidi and Al Shindagha",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Editorial grouping of named operator/DET locations; no administrative boundary claim.",
+        "assumptions": [
+          "No entrance coordinates or last-mile precision claimed."
+        ]
+      }
+    },
+    {
+      "area_id": "deira",
+      "name": "Deira",
+      "context": "Creek-side accommodation alternative; inter-area journeys remain estimates",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Editorial grouping of named operator/DET locations; no administrative boundary claim.",
+        "assumptions": [
+          "No entrance coordinates or last-mile precision claimed."
+        ]
+      }
+    },
+    {
+      "area_id": "al_barsha",
+      "name": "Al Barsha",
+      "context": "Accommodation and Al Fanar Al Barsha Pond Park meal cluster",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Editorial grouping of named operator/DET locations; no administrative boundary claim.",
+        "assumptions": [
+          "No entrance coordinates or last-mile precision claimed."
+        ]
+      }
+    },
+    {
+      "area_id": "downtown",
+      "name": "Downtown Dubai",
+      "context": "Dubai Mall, Burj Lake and Souk Al Bahar walking cluster",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Editorial grouping of named operator/DET locations; no administrative boundary claim.",
+        "assumptions": [
+          "No entrance coordinates or last-mile precision claimed."
+        ]
+      }
+    },
+    {
+      "area_id": "jumeirah",
+      "name": "Jumeirah and Umm Suqeim",
+      "context": "Museum, mosque and public beach cluster; long transfers separated",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Editorial grouping of named operator/DET locations; no administrative boundary claim.",
+        "assumptions": [
+          "No entrance coordinates or last-mile precision claimed."
+        ]
+      }
+    },
+    {
+      "area_id": "zabeel",
+      "name": "Zabeel",
+      "context": "Dubai Frame discovery context; admission not yet verified",
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Editorial grouping of named operator/DET locations; no administrative boundary claim.",
+        "assumptions": [
+          "No entrance coordinates or last-mile precision claimed."
+        ]
+      }
+    }
+  ]
+}

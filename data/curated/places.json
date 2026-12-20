@@ -1,0 +1,993 @@
+{
+  "schema_version": "1.1.0",
+  "dataset_version": "dubai-seed-2026-12-19.1",
+  "records": [
+    {
+      "place_id": "al_fahidi",
+      "name": "Al Fahidi Historical Neighbourhood",
+      "category": "neighborhood",
+      "area_id": "bur_dubai",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_al_fahidi"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "interests": [
+        "culture",
+        "architecture"
+      ],
+      "visit_duration_minutes": {
+        "low": 45,
+        "high": 90
+      },
+      "price_ids": [
+        "entry_al_fahidi"
+      ],
+      "accessibility_notes": [
+        "Outdoor neighbourhood only; internal galleries may charge separately."
+      ],
+      "opening_hours": {
+        "weekly": [
+          {
+            "weekday": 0,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 1,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 2,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 3,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 4,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 5,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 6,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          }
+        ],
+        "evidence": {
+          "kind": "curated_estimate",
+          "origin": "manual_estimate",
+          "source_ids": [
+            "src_al_fahidi"
+          ],
+          "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+          "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+          "freshness": "current",
+          "review_status": "provisional",
+          "estimate_method": "Conservative 09:00–19:00 daytime planning window, not verified operating hours.",
+          "assumptions": [
+            "Check venue access before travel; no live availability claim."
+          ]
+        }
+      }
+    },
+    {
+      "place_id": "al_seef",
+      "name": "Al Seef waterfront walk",
+      "category": "neighborhood",
+      "area_id": "bur_dubai",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_al_seef"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "interests": [
+        "culture",
+        "outdoors"
+      ],
+      "visit_duration_minutes": {
+        "low": 45,
+        "high": 90
+      },
+      "price_ids": [
+        "entry_al_seef"
+      ],
+      "accessibility_notes": [],
+      "opening_hours": {
+        "weekly": [
+          {
+            "weekday": 0,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 1,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 2,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 3,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 4,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 5,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 6,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          }
+        ],
+        "evidence": {
+          "kind": "curated_estimate",
+          "origin": "manual_estimate",
+          "source_ids": [
+            "src_al_seef"
+          ],
+          "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+          "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+          "freshness": "current",
+          "review_status": "provisional",
+          "estimate_method": "Conservative 09:00–19:00 daytime planning window, not verified operating hours.",
+          "assumptions": [
+            "Check venue access before travel; no live availability claim."
+          ]
+        }
+      }
+    },
+    {
+      "place_id": "shindagha",
+      "name": "Al Shindagha Museum",
+      "category": "attraction",
+      "area_id": "bur_dubai",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_shindagha"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "interests": [
+        "culture"
+      ],
+      "visit_duration_minutes": {
+        "low": 90,
+        "high": 150
+      },
+      "price_ids": [
+        "entry_shindagha"
+      ],
+      "accessibility_notes": [
+        "Online admission reference; booking recommended."
+      ],
+      "opening_hours": {
+        "weekly": [
+          {
+            "weekday": 0,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 1,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 2,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 3,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 4,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 5,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 6,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          }
+        ],
+        "evidence": {
+          "kind": "curated_estimate",
+          "origin": "manual_estimate",
+          "source_ids": [
+            "src_shindagha"
+          ],
+          "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+          "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+          "freshness": "current",
+          "review_status": "provisional",
+          "estimate_method": "Conservative 09:00–19:00 daytime planning window, not verified operating hours.",
+          "assumptions": [
+            "Check venue access before travel; no live availability claim."
+          ]
+        }
+      }
+    },
+    {
+      "place_id": "dubai_mall",
+      "name": "Dubai Mall pedestrian visit",
+      "category": "attraction",
+      "area_id": "downtown",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_dubai_mall"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "interests": [
+        "shopping",
+        "architecture"
+      ],
+      "visit_duration_minutes": {
+        "low": 60,
+        "high": 120
+      },
+      "price_ids": [
+        "entry_dubai_mall"
+      ],
+      "accessibility_notes": [],
+      "opening_hours": {
+        "weekly": [
+          {
+            "weekday": 0,
+            "start": "10:00:00",
+            "end": "20:00:00"
+          },
+          {
+            "weekday": 1,
+            "start": "10:00:00",
+            "end": "20:00:00"
+          },
+          {
+            "weekday": 2,
+            "start": "10:00:00",
+            "end": "20:00:00"
+          },
+          {
+            "weekday": 3,
+            "start": "10:00:00",
+            "end": "20:00:00"
+          },
+          {
+            "weekday": 4,
+            "start": "10:00:00",
+            "end": "20:00:00"
+          },
+          {
+            "weekday": 5,
+            "start": "10:00:00",
+            "end": "20:00:00"
+          },
+          {
+            "weekday": 6,
+            "start": "10:00:00",
+            "end": "20:00:00"
+          }
+        ],
+        "evidence": {
+          "kind": "curated_estimate",
+          "origin": "manual_estimate",
+          "source_ids": [
+            "src_dubai_mall"
+          ],
+          "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+          "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+          "freshness": "current",
+          "review_status": "provisional",
+          "estimate_method": "Published 10:00 opening; use conservative 20:00 planning cutoff instead of overnight hours.",
+          "assumptions": [
+            "Ticketed attractions and shopping expenses excluded."
+          ]
+        }
+      }
+    },
+    {
+      "place_id": "souk_bahar",
+      "name": "Souk Al Bahar walk",
+      "category": "attraction",
+      "area_id": "downtown",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_souk_bahar"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "interests": [
+        "culture",
+        "shopping",
+        "architecture"
+      ],
+      "visit_duration_minutes": {
+        "low": 30,
+        "high": 60
+      },
+      "price_ids": [
+        "entry_souk_bahar"
+      ],
+      "accessibility_notes": [],
+      "opening_hours": {
+        "weekly": [
+          {
+            "weekday": 0,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 1,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 2,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 3,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 4,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 5,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 6,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          }
+        ],
+        "evidence": {
+          "kind": "curated_estimate",
+          "origin": "manual_estimate",
+          "source_ids": [
+            "src_souk_bahar"
+          ],
+          "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+          "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+          "freshness": "current",
+          "review_status": "provisional",
+          "estimate_method": "Conservative 09:00–19:00 daytime planning window, not verified operating hours.",
+          "assumptions": [
+            "Check venue access before travel; no live availability claim."
+          ]
+        }
+      }
+    },
+    {
+      "place_id": "fountain",
+      "name": "Dubai Fountain public viewing",
+      "category": "attraction",
+      "area_id": "downtown",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_fountain"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "interests": [
+        "architecture",
+        "outdoors"
+      ],
+      "visit_duration_minutes": {
+        "low": 30,
+        "high": 45
+      },
+      "price_ids": [
+        "entry_fountain"
+      ],
+      "accessibility_notes": [
+        "Public viewing only; no boardwalk or lake ride."
+      ],
+      "opening_hours": {
+        "weekly": [
+          {
+            "weekday": 0,
+            "start": "18:00:00",
+            "end": "23:00:00"
+          },
+          {
+            "weekday": 1,
+            "start": "18:00:00",
+            "end": "23:00:00"
+          },
+          {
+            "weekday": 2,
+            "start": "18:00:00",
+            "end": "23:00:00"
+          },
+          {
+            "weekday": 3,
+            "start": "18:00:00",
+            "end": "23:00:00"
+          },
+          {
+            "weekday": 4,
+            "start": "18:00:00",
+            "end": "23:00:00"
+          },
+          {
+            "weekday": 5,
+            "start": "18:00:00",
+            "end": "23:00:00"
+          },
+          {
+            "weekday": 6,
+            "start": "18:00:00",
+            "end": "23:00:00"
+          }
+        ],
+        "evidence": {
+          "kind": "primary_source",
+          "origin": "official_page",
+          "source_ids": [
+            "src_fountain"
+          ],
+          "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+          "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+          "freshness": "current",
+          "review_status": "reviewed"
+        }
+      }
+    },
+    {
+      "place_id": "mosque",
+      "name": "Jumeirah Mosque public visit",
+      "category": "attraction",
+      "area_id": "jumeirah",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_mosque"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "interests": [
+        "culture",
+        "architecture"
+      ],
+      "visit_duration_minutes": {
+        "low": 75,
+        "high": 75
+      },
+      "price_ids": [
+        "entry_mosque"
+      ],
+      "accessibility_notes": [
+        "Closed Friday. Dress modestly; confirm session availability."
+      ],
+      "opening_hours": {
+        "weekly": [
+          {
+            "weekday": 0,
+            "start": "10:00:00",
+            "end": "11:15:00"
+          },
+          {
+            "weekday": 0,
+            "start": "14:00:00",
+            "end": "15:15:00"
+          },
+          {
+            "weekday": 1,
+            "start": "10:00:00",
+            "end": "11:15:00"
+          },
+          {
+            "weekday": 1,
+            "start": "14:00:00",
+            "end": "15:15:00"
+          },
+          {
+            "weekday": 2,
+            "start": "10:00:00",
+            "end": "11:15:00"
+          },
+          {
+            "weekday": 2,
+            "start": "14:00:00",
+            "end": "15:15:00"
+          },
+          {
+            "weekday": 3,
+            "start": "10:00:00",
+            "end": "11:15:00"
+          },
+          {
+            "weekday": 3,
+            "start": "14:00:00",
+            "end": "15:15:00"
+          },
+          {
+            "weekday": 5,
+            "start": "10:00:00",
+            "end": "11:15:00"
+          },
+          {
+            "weekday": 5,
+            "start": "14:00:00",
+            "end": "15:15:00"
+          },
+          {
+            "weekday": 6,
+            "start": "10:00:00",
+            "end": "11:15:00"
+          },
+          {
+            "weekday": 6,
+            "start": "14:00:00",
+            "end": "15:15:00"
+          }
+        ],
+        "evidence": {
+          "kind": "primary_source",
+          "origin": "official_page",
+          "source_ids": [
+            "src_mosque",
+            "src_mosque_context"
+          ],
+          "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+          "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+          "freshness": "current",
+          "review_status": "reviewed"
+        }
+      }
+    },
+    {
+      "place_id": "etihad",
+      "name": "Etihad Museum",
+      "category": "attraction",
+      "area_id": "jumeirah",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_etihad"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "interests": [
+        "culture",
+        "architecture"
+      ],
+      "visit_duration_minutes": {
+        "low": 90,
+        "high": 150
+      },
+      "price_ids": [
+        "entry_etihad"
+      ],
+      "accessibility_notes": [],
+      "opening_hours": {
+        "weekly": [
+          {
+            "weekday": 0,
+            "start": "10:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 1,
+            "start": "10:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 2,
+            "start": "10:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 3,
+            "start": "10:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 4,
+            "start": "10:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 5,
+            "start": "10:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 6,
+            "start": "10:00:00",
+            "end": "19:00:00"
+          }
+        ],
+        "evidence": {
+          "kind": "curated_estimate",
+          "origin": "manual_estimate",
+          "source_ids": [
+            "src_etihad"
+          ],
+          "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+          "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+          "freshness": "current",
+          "review_status": "provisional",
+          "estimate_method": "Opening time unverified: schedule only 10:00–19:00; published closing is 20:00.",
+          "assumptions": [
+            "Confirm opening time before travel."
+          ]
+        }
+      }
+    },
+    {
+      "place_id": "kite_beach",
+      "name": "Kite Beach public beach",
+      "category": "beach",
+      "area_id": "jumeirah",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_kite_beach"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "interests": [
+        "beaches",
+        "outdoors"
+      ],
+      "visit_duration_minutes": {
+        "low": 60,
+        "high": 120
+      },
+      "price_ids": [
+        "entry_kite_beach"
+      ],
+      "accessibility_notes": [
+        "Paid equipment excluded. Not dog friendly. Swimming safety depends on local conditions."
+      ],
+      "opening_hours": {
+        "weekly": [
+          {
+            "weekday": 0,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 1,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 2,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 3,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 4,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 5,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 6,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          }
+        ],
+        "evidence": {
+          "kind": "curated_estimate",
+          "origin": "manual_estimate",
+          "source_ids": [
+            "src_kite_beach"
+          ],
+          "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+          "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+          "freshness": "current",
+          "review_status": "provisional",
+          "estimate_method": "Conservative 09:00–19:00 daytime planning window, not verified operating hours.",
+          "assumptions": [
+            "Check venue access before travel; no live availability claim."
+          ]
+        }
+      }
+    },
+    {
+      "place_id": "sunset_beach",
+      "name": "Sunset Beach public beach",
+      "category": "beach",
+      "area_id": "jumeirah",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_sunset_beach"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "interests": [
+        "beaches",
+        "outdoors"
+      ],
+      "visit_duration_minutes": {
+        "low": 45,
+        "high": 90
+      },
+      "price_ids": [
+        "entry_sunset_beach"
+      ],
+      "accessibility_notes": [],
+      "opening_hours": {
+        "weekly": [
+          {
+            "weekday": 0,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 1,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 2,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 3,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 4,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 5,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 6,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          }
+        ],
+        "evidence": {
+          "kind": "curated_estimate",
+          "origin": "manual_estimate",
+          "source_ids": [
+            "src_sunset_beach"
+          ],
+          "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+          "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+          "freshness": "current",
+          "review_status": "provisional",
+          "estimate_method": "Conservative 09:00–19:00 daytime planning window, not verified operating hours.",
+          "assumptions": [
+            "Check venue access before travel; no live availability claim."
+          ]
+        }
+      }
+    },
+    {
+      "place_id": "museum_future",
+      "name": "Museum of the Future exhibitions",
+      "category": "attraction",
+      "area_id": "zabeel",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_museum_future"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "interests": [
+        "architecture"
+      ],
+      "eligibility": "suspended",
+      "exclusion_reason": "Official notice: exhibitions temporarily closed; reopening date unknown."
+    },
+    {
+      "place_id": "dubai_frame",
+      "name": "Dubai Frame",
+      "category": "attraction",
+      "area_id": "zabeel",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_frame"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "interests": [
+        "architecture"
+      ],
+      "eligibility": "discovery_only",
+      "exclusion_reason": "Official identity reviewed; admission and operating hours not yet verified."
+    },
+    {
+      "place_id": "al_fanar_barsha",
+      "name": "Al Fanar Al Barsha Pond Park",
+      "category": "restaurant",
+      "area_id": "al_barsha",
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_al_fanar_menu"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "interests": [
+        "local_food",
+        "culture"
+      ],
+      "visit_duration_minutes": {
+        "low": 45,
+        "high": 90
+      },
+      "price_ids": [
+        "meal_dinner_simple"
+      ],
+      "accessibility_notes": [
+        "Exact branch. Menu source supports Emirati dishes; dietary suitability is not inferred."
+      ],
+      "opening_hours": {
+        "weekly": [
+          {
+            "weekday": 0,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 1,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 2,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 3,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 4,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 5,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          },
+          {
+            "weekday": 6,
+            "start": "09:00:00",
+            "end": "19:00:00"
+          }
+        ],
+        "evidence": {
+          "kind": "curated_estimate",
+          "origin": "manual_estimate",
+          "source_ids": [
+            "src_al_fanar_menu"
+          ],
+          "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+          "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+          "freshness": "current",
+          "review_status": "provisional",
+          "estimate_method": "Conservative 09:00–19:00 daytime planning window, not verified operating hours.",
+          "assumptions": [
+            "Check venue access before travel; no live availability claim."
+          ]
+        }
+      }
+    }
+  ]
+}

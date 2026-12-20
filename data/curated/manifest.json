@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.1.0",
+  "dataset_version": "dubai-seed-2026-12-19.1",
+  "published_on": "2026-12-19",
+  "files": [
+    {
+      "name": "areas.json",
+      "record_count": 6,
+      "sha256": "1224be6f28d05632d1cbe02b796a23e7457e1b19470a05294f8ab8d7479d1733"
+    },
+    {
+      "name": "places.json",
+      "record_count": 13,
+      "sha256": "96e5a19fa00fb2d87cc62d36888a1020430acd23bbcf24a77f7ef034091e0dde"
+    },
+    {
+      "name": "prices.json",
+      "record_count": 44,
+      "sha256": "eac3a7243dea06fe4a07d3a6633babacd6f2e76d1e1469036fdb84d30b70fee3"
+    },
+    {
+      "name": "accommodation.json",
+      "record_count": 4,
+      "sha256": "31a65fb3d61b4fecd94688df1106328a2953259dd27ee66fb700724a735d3174"
+    },
+    {
+      "name": "routes.json",
+      "record_count": 28,
+      "sha256": "60736246d075dd1705728657b6af61c6bdb370aa290b7b97ca57cfbb5f26c3c4"
+    },
+    {
+      "name": "transport_fares.json",
+      "record_count": 6,
+      "sha256": "7a7f65524767672c4758274551ed002e0d1bb3a2b5efb94dea7065514c328de7"
+    },
+    {
+      "name": "sources.json",
+      "record_count": 19,
+      "sha256": "7a0634996d39110878ef2a1165f117240d5fcb8d767e2c891e7153dd8fb0c7bd"
+    }
+  ],
+  "coverage": [
+    "10 active attractions/experiences + one branch-specific restaurant",
+    "Six complete-meal allowances plus six exact menu items",
+    "Four room/fee planning envelopes",
+    "28 directional route estimates across four-day clusters",
+    "Culture, local food, beaches and supported zero-cost sightseeing"
+  ],
+  "limitations": [
+    "Hotel envelopes and mandatory-charge reserves are provisional policy assumptions, not sampled market rates or confirmed fees.",
+    "Route durations and taxi costs are manual estimates; no live navigation.",
+    "Unknown venue hours use explicitly provisional daytime windows.",
+    "Museum of the Future suspended; Dubai Frame discovery-only.",
+    "No crowd, dietary, wheelchair-access or live availability guarantees."
+  ]
+}

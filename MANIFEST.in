@@ -1,0 +1,2 @@
+recursive-include data/curated *.json *.md
+recursive-include examples *.json

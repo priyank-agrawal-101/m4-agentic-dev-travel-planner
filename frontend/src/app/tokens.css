@@ -1,0 +1,19 @@
+:root {
+  --canvas: #f7f4ee;
+  --surface: #fff;
+  --surface-warm: #eee8dc;
+  --ink: #183c39;
+  --body: #344d49;
+  --muted: #60716b;
+  --primary: #18594e;
+  --primary-hover: #12473e;
+  --primary-tint: #e6f0e9;
+  --accent: #9b6325;
+  --accent-tint: #fbefdb;
+  --line: #dedfd6;
+  --danger: #a23432;
+  --danger-tint: #fbeae8;
+  --focus: #286c9a;
+  --radius: 18px;
+  --shadow: 0 12px 32px rgb(24 60 57 / 4%);
+}

@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.1.0",
+  "dataset_version": "dubai-seed-2026-12-19.1",
+  "records": [
+    {
+      "fare_id": "silver_1",
+      "product": "nol silver regular",
+      "mode": "public_transport",
+      "zone_count": 1,
+      "price_id": "fare_silver_1",
+      "acquisition_price_id": "silver_noncredit_acquisition",
+      "conditions": [
+        "No daily cap or concession assumed.",
+        "Confirm actual zones; manually estimated routes use the conservative more-than-two-zone fare.",
+        "Silver purchase requires AED 25 cash incl. AED 19 credit: noncredit expense is AED 6; unused credit needs a cash-outlay allowance."
+      ],
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_rta_nol",
+          "src_rta_products"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "cash_purchase_aed": "25.00",
+      "included_credit_aed": "19.00"
+    },
+    {
+      "fare_id": "silver_2",
+      "product": "nol silver regular",
+      "mode": "public_transport",
+      "zone_count": 2,
+      "price_id": "fare_silver_2",
+      "acquisition_price_id": "silver_noncredit_acquisition",
+      "conditions": [
+        "No daily cap or concession assumed.",
+        "Confirm actual zones; manually estimated routes use the conservative more-than-two-zone fare.",
+        "Silver purchase requires AED 25 cash incl. AED 19 credit: noncredit expense is AED 6; unused credit needs a cash-outlay allowance."
+      ],
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_rta_nol",
+          "src_rta_products"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "cash_purchase_aed": "25.00",
+      "included_credit_aed": "19.00"
+    },
+    {
+      "fare_id": "silver_3",
+      "product": "nol silver regular",
+      "mode": "public_transport",
+      "zone_count": 3,
+      "price_id": "fare_silver_3",
+      "acquisition_price_id": "silver_noncredit_acquisition",
+      "conditions": [
+        "No daily cap or concession assumed.",
+        "Confirm actual zones; manually estimated routes use the conservative more-than-two-zone fare.",
+        "Silver purchase requires AED 25 cash incl. AED 19 credit: noncredit expense is AED 6; unused credit needs a cash-outlay allowance."
+      ],
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_rta_nol",
+          "src_rta_products"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "cash_purchase_aed": "25.00",
+      "included_credit_aed": "19.00"
+    },
+    {
+      "fare_id": "red_1",
+      "product": "nol red regular",
+      "mode": "public_transport",
+      "zone_count": 1,
+      "price_id": "fare_red_1",
+      "acquisition_price_id": "red_ticket_acquisition",
+      "conditions": [
+        "No daily cap or concession assumed.",
+        "Confirm actual zones; manually estimated routes use the conservative more-than-two-zone fare.",
+        "AED 2 ticket acquisition; reusable for up to 10 journeys."
+      ],
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_rta_nol",
+          "src_rta_products"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "cash_purchase_aed": "2.00",
+      "included_credit_aed": "0.00"
+    },
+    {
+      "fare_id": "red_2",
+      "product": "nol red regular",
+      "mode": "public_transport",
+      "zone_count": 2,
+      "price_id": "fare_red_2",
+      "acquisition_price_id": "red_ticket_acquisition",
+      "conditions": [
+        "No daily cap or concession assumed.",
+        "Confirm actual zones; manually estimated routes use the conservative more-than-two-zone fare.",
+        "AED 2 ticket acquisition; reusable for up to 10 journeys."
+      ],
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_rta_nol",
+          "src_rta_products"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "cash_purchase_aed": "2.00",
+      "included_credit_aed": "0.00"
+    },
+    {
+      "fare_id": "red_3",
+      "product": "nol red regular",
+      "mode": "public_transport",
+      "zone_count": 3,
+      "price_id": "fare_red_3",
+      "acquisition_price_id": "red_ticket_acquisition",
+      "conditions": [
+        "No daily cap or concession assumed.",
+        "Confirm actual zones; manually estimated routes use the conservative more-than-two-zone fare.",
+        "AED 2 ticket acquisition; reusable for up to 10 journeys."
+      ],
+      "evidence": {
+        "kind": "primary_source",
+        "origin": "official_page",
+        "source_ids": [
+          "src_rta_nol",
+          "src_rta_products"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "reviewed"
+      },
+      "cash_purchase_aed": "2.00",
+      "included_credit_aed": "0.00"
+    }
+  ]
+}

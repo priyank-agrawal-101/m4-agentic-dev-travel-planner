@@ -1,0 +1,762 @@
+{
+  "schema_version": "1.1.0",
+  "dataset_version": "dubai-seed-2026-12-19.1",
+  "records": [
+    {
+      "route_id": "al_fahidi.al_seef.walking",
+      "origin_id": "al_fahidi",
+      "destination_id": "al_seef",
+      "mode": "walking",
+      "duration_minutes": {
+        "low": 10,
+        "high": 25
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": null
+    },
+    {
+      "route_id": "al_seef.al_fahidi.walking",
+      "origin_id": "al_seef",
+      "destination_id": "al_fahidi",
+      "mode": "walking",
+      "duration_minutes": {
+        "low": 10,
+        "high": 25
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": null
+    },
+    {
+      "route_id": "al_seef.shindagha.walking",
+      "origin_id": "al_seef",
+      "destination_id": "shindagha",
+      "mode": "walking",
+      "duration_minutes": {
+        "low": 20,
+        "high": 40
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": null
+    },
+    {
+      "route_id": "shindagha.al_seef.walking",
+      "origin_id": "shindagha",
+      "destination_id": "al_seef",
+      "mode": "walking",
+      "duration_minutes": {
+        "low": 20,
+        "high": 40
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": null
+    },
+    {
+      "route_id": "al_fahidi.shindagha.walking",
+      "origin_id": "al_fahidi",
+      "destination_id": "shindagha",
+      "mode": "walking",
+      "duration_minutes": {
+        "low": 15,
+        "high": 35
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": null
+    },
+    {
+      "route_id": "shindagha.al_fahidi.walking",
+      "origin_id": "shindagha",
+      "destination_id": "al_fahidi",
+      "mode": "walking",
+      "duration_minutes": {
+        "low": 15,
+        "high": 35
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": null
+    },
+    {
+      "route_id": "dubai_mall.souk_bahar.walking",
+      "origin_id": "dubai_mall",
+      "destination_id": "souk_bahar",
+      "mode": "walking",
+      "duration_minutes": {
+        "low": 10,
+        "high": 25
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": null
+    },
+    {
+      "route_id": "souk_bahar.dubai_mall.walking",
+      "origin_id": "souk_bahar",
+      "destination_id": "dubai_mall",
+      "mode": "walking",
+      "duration_minutes": {
+        "low": 10,
+        "high": 25
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": null
+    },
+    {
+      "route_id": "souk_bahar.fountain.walking",
+      "origin_id": "souk_bahar",
+      "destination_id": "fountain",
+      "mode": "walking",
+      "duration_minutes": {
+        "low": 5,
+        "high": 20
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": null
+    },
+    {
+      "route_id": "fountain.souk_bahar.walking",
+      "origin_id": "fountain",
+      "destination_id": "souk_bahar",
+      "mode": "walking",
+      "duration_minutes": {
+        "low": 5,
+        "high": 20
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": null
+    },
+    {
+      "route_id": "mosque.etihad.walking",
+      "origin_id": "mosque",
+      "destination_id": "etihad",
+      "mode": "walking",
+      "duration_minutes": {
+        "low": 10,
+        "high": 25
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": null
+    },
+    {
+      "route_id": "etihad.mosque.walking",
+      "origin_id": "etihad",
+      "destination_id": "mosque",
+      "mode": "walking",
+      "duration_minutes": {
+        "low": 10,
+        "high": 25
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": null
+    },
+    {
+      "route_id": "kite_beach.sunset_beach.walking",
+      "origin_id": "kite_beach",
+      "destination_id": "sunset_beach",
+      "mode": "walking",
+      "duration_minutes": {
+        "low": 20,
+        "high": 40
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": null
+    },
+    {
+      "route_id": "sunset_beach.kite_beach.walking",
+      "origin_id": "sunset_beach",
+      "destination_id": "kite_beach",
+      "mode": "walking",
+      "duration_minutes": {
+        "low": 20,
+        "high": 40
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": null
+    },
+    {
+      "route_id": "bur_dubai.downtown.public_transport",
+      "origin_id": "bur_dubai",
+      "destination_id": "downtown",
+      "mode": "public_transport",
+      "duration_minutes": {
+        "low": 35,
+        "high": 65
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": "fare_red_3"
+    },
+    {
+      "route_id": "downtown.bur_dubai.public_transport",
+      "origin_id": "downtown",
+      "destination_id": "bur_dubai",
+      "mode": "public_transport",
+      "duration_minutes": {
+        "low": 35,
+        "high": 65
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": "fare_red_3"
+    },
+    {
+      "route_id": "deira.bur_dubai.public_transport",
+      "origin_id": "deira",
+      "destination_id": "bur_dubai",
+      "mode": "public_transport",
+      "duration_minutes": {
+        "low": 20,
+        "high": 45
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": "fare_red_3"
+    },
+    {
+      "route_id": "bur_dubai.deira.public_transport",
+      "origin_id": "bur_dubai",
+      "destination_id": "deira",
+      "mode": "public_transport",
+      "duration_minutes": {
+        "low": 20,
+        "high": 45
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": "fare_red_3"
+    },
+    {
+      "route_id": "al_barsha.downtown.public_transport",
+      "origin_id": "al_barsha",
+      "destination_id": "downtown",
+      "mode": "public_transport",
+      "duration_minutes": {
+        "low": 40,
+        "high": 75
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": "fare_red_3"
+    },
+    {
+      "route_id": "downtown.al_barsha.public_transport",
+      "origin_id": "downtown",
+      "destination_id": "al_barsha",
+      "mode": "public_transport",
+      "duration_minutes": {
+        "low": 40,
+        "high": 75
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": "fare_red_3"
+    },
+    {
+      "route_id": "bur_dubai.jumeirah.taxi",
+      "origin_id": "bur_dubai",
+      "destination_id": "jumeirah",
+      "mode": "taxi",
+      "duration_minutes": {
+        "low": 25,
+        "high": 55
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": "taxi_bur_dubai.jumeirah.taxi"
+    },
+    {
+      "route_id": "jumeirah.bur_dubai.taxi",
+      "origin_id": "jumeirah",
+      "destination_id": "bur_dubai",
+      "mode": "taxi",
+      "duration_minutes": {
+        "low": 25,
+        "high": 55
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": "taxi_jumeirah.bur_dubai.taxi"
+    },
+    {
+      "route_id": "downtown.jumeirah.taxi",
+      "origin_id": "downtown",
+      "destination_id": "jumeirah",
+      "mode": "taxi",
+      "duration_minutes": {
+        "low": 25,
+        "high": 55
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": "taxi_downtown.jumeirah.taxi"
+    },
+    {
+      "route_id": "jumeirah.downtown.taxi",
+      "origin_id": "jumeirah",
+      "destination_id": "downtown",
+      "mode": "taxi",
+      "duration_minutes": {
+        "low": 25,
+        "high": 55
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": "taxi_jumeirah.downtown.taxi"
+    },
+    {
+      "route_id": "jumeirah.al_barsha.taxi",
+      "origin_id": "jumeirah",
+      "destination_id": "al_barsha",
+      "mode": "taxi",
+      "duration_minutes": {
+        "low": 25,
+        "high": 55
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": "taxi_jumeirah.al_barsha.taxi"
+    },
+    {
+      "route_id": "al_barsha.jumeirah.taxi",
+      "origin_id": "al_barsha",
+      "destination_id": "jumeirah",
+      "mode": "taxi",
+      "duration_minutes": {
+        "low": 25,
+        "high": 55
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": "taxi_al_barsha.jumeirah.taxi"
+    },
+    {
+      "route_id": "deira.downtown.public_transport",
+      "origin_id": "deira",
+      "destination_id": "downtown",
+      "mode": "public_transport",
+      "duration_minutes": {
+        "low": 40,
+        "high": 70
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": "fare_red_3"
+    },
+    {
+      "route_id": "downtown.deira.public_transport",
+      "origin_id": "downtown",
+      "destination_id": "deira",
+      "mode": "public_transport",
+      "duration_minutes": {
+        "low": 40,
+        "high": 70
+      },
+      "evidence": {
+        "kind": "curated_estimate",
+        "origin": "manual_estimate",
+        "source_ids": [
+          "src_planning_policy"
+        ],
+        "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+        "last_reviewed_at": "2026-12-19T18:30:04.409634+00:00",
+        "freshness": "current",
+        "review_status": "provisional",
+        "estimate_method": "Manual directional cluster matrix; walking ranges include pedestrian access; transit/taxi ranges include access, waits and egress; no live routing.",
+        "assumptions": [
+          "Upper duration used for feasibility, with a separate configurable transition buffer.",
+          "Both directions are independent published estimates; equal ranges do not claim symmetric traffic."
+        ]
+      },
+      "price_id": "fare_red_3"
+    }
+  ]
+}

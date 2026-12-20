@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.1.0",
+  "dataset_version": "dubai-seed-2026-12-19.1",
+  "records": [
+    {
+      "source_id": "src_al_fahidi",
+      "publisher": "Dubai Department of Economy and Tourism / Visit Dubai",
+      "origin": "official_page",
+      "url": "https://www.visitdubai.com/en/places-to-visit/al-fahidi-historical-neighbourhood",
+      "retrieved_at": "2026-12-19T18:22:59.617622+00:00",
+      "license_or_usage_note": "Public-page factual review with attribution and source link. No open reuse licence established; do not redistribute page text or images.",
+      "reviewed_fields": [
+        "Identity, Bur Dubai context and free outdoor admission"
+      ],
+      "limitations": [
+        "Internal galleries and shops have separate fees; opening hours not established"
+      ]
+    },
+    {
+      "source_id": "src_al_seef",
+      "publisher": "Dubai Department of Economy and Tourism / Visit Dubai",
+      "origin": "official_page",
+      "url": "https://www.visitdubai.com/en/places-to-visit/al-seef",
+      "retrieved_at": "2026-12-19T18:23:00.012151+00:00",
+      "license_or_usage_note": "Public-page factual review with attribution and source link. No open reuse licence established; do not redistribute page text or images.",
+      "reviewed_fields": [
+        "Heritage streets, waterfront context, shopping and dining"
+      ],
+      "limitations": [
+        "No admission fee or opening hours explicitly published in reviewed content"
+      ]
+    },
+    {
+      "source_id": "src_kite_beach",
+      "publisher": "Dubai Department of Economy and Tourism / Visit Dubai",
+      "origin": "official_page",
+      "url": "https://www.visitdubai.com/en/places-to-visit/kite-beach",
+      "retrieved_at": "2026-12-19T18:23:00.724414+00:00",
+      "license_or_usage_note": "Public-page factual review with attribution and source link. No open reuse licence established; do not redistribute page text or images.",
+      "reviewed_fields": [
+        "Public beach, free entry, paid equipment excluded, bus access"
+      ],
+      "limitations": [
+        "No guaranteed future access, crowds or weather"
+      ]
+    },
+    {
+      "source_id": "src_sunset_beach",
+      "publisher": "Dubai Department of Economy and Tourism / Visit Dubai",
+      "origin": "official_page",
+      "url": "https://www.visitdubai.com/en/places-to-visit/sunset-beach",
+      "retrieved_at": "2026-12-19T18:25:40.041834+00:00",
+      "license_or_usage_note": "Public-page factual review with attribution and source link. No open reuse licence established; do not redistribute page text or images.",
+      "reviewed_fields": [
+        "Public beach, free entry, Umm Suqeim location"
+      ],
+      "limitations": [
+        "No live swimming-safety or crowd data"
+      ]
+    },
+    {
+      "source_id": "src_fountain",
+      "publisher": "Dubai Department of Economy and Tourism / Visit Dubai",
+      "origin": "official_page",
+      "url": "https://www.visitdubai.com/en/places-to-visit/the-dubai-fountain",
+      "retrieved_at": "2026-12-19T18:23:01.535549+00:00",
+      "license_or_usage_note": "Public-page factual review with attribution and source link. No open reuse licence established; do not redistribute page text or images.",
+      "reviewed_fields": [
+        "Free show viewing; evening shows every 30 minutes from 18:00 to 23:00"
+      ],
+      "limitations": [
+        "Boardwalk and lake rides are separate paid products"
+      ]
+    },
+    {
+      "source_id": "src_etihad",
+      "publisher": "Dubai Department of Economy and Tourism / Visit Dubai",
+      "origin": "official_page",
+      "url": "https://www.visitdubai.com/en/places-to-visit/etihad-museum",
+      "retrieved_at": "2026-12-19T18:23:03.246552+00:00",
+      "license_or_usage_note": "Public-page factual review with attribution and source link. No open reuse licence established; do not redistribute page text or images.",
+      "reviewed_fields": [
+        "Individual admission AED 25, Jumeirah location, closing at 20:00"
+      ],
+      "limitations": [
+        "Group/student discounts excluded; opening time not established"
+      ]
+    },
+    {
+      "source_id": "src_shindagha",
+      "publisher": "Dubai Department of Economy and Tourism / Visit Dubai",
+      "origin": "official_page",
+      "url": "https://www.visitdubai.com/en/places-to-visit/al-shindagha-museum",
+      "retrieved_at": "2026-12-19T18:24:17.170001+00:00",
+      "license_or_usage_note": "Public-page factual review with attribution and source link. No open reuse licence established; do not redistribute page text or images.",
+      "reviewed_fields": [
+        "Online individual admission AED 50, Bur Dubai location, booking recommended"
+      ],
+      "limitations": [
+        "Operator venue page timed out; hours provisional; no dated availability guaranteed"
+      ]
+    },
+    {
+      "source_id": "src_mosque",
+      "publisher": "Sheikh Mohammed Centre for Cultural Understanding / Jumeirah Mosque",
+      "origin": "official_page",
+      "url": "https://www.jumeirahmosque.ae/mosque-visit-public/",
+      "retrieved_at": "2026-12-19T18:27:31.730390+00:00",
+      "license_or_usage_note": "Public-page factual review with attribution and source link. No open reuse licence established; do not redistribute page text or images.",
+      "reviewed_fields": [
+        "Public visit AED 55 per person, 10:00 and 14:00 sessions, closed Friday"
+      ],
+      "limitations": [
+        "Confirm session availability; 75-minute visit duration is supported by Visit Dubai"
+      ]
+    },
+    {
+      "source_id": "src_mosque_context",
+      "publisher": "Dubai Department of Economy and Tourism / Visit Dubai",
+      "origin": "official_page",
+      "url": "https://www.visitdubai.com/en/places-to-visit/jumeirah-mosque",
+      "retrieved_at": "2026-12-19T18:23:03.263419+00:00",
+      "license_or_usage_note": "Public-page factual review with attribution and source link. No open reuse licence established; do not redistribute page text or images.",
+      "reviewed_fields": [
+        "Mosque identity, Jumeirah location and 75-minute tour duration"
+      ],
+      "limitations": [
+        "Operator public-visit page takes precedence for current fee and sessions"
+      ]
+    },
+    {
+      "source_id": "src_souk_bahar",
+      "publisher": "Dubai Department of Economy and Tourism / Visit Dubai",
+      "origin": "official_page",
+      "url": "https://www.visitdubai.com/en/places-to-visit/souk-al-bahar",
+      "retrieved_at": "2026-12-19T18:24:19.075533+00:00",
+      "license_or_usage_note": "Public-page factual review with attribution and source link. No open reuse licence established; do not redistribute page text or images.",
+      "reviewed_fields": [
+        "Market identity and walkable access from Dubai Mall and Burj Lake"
+      ],
+      "limitations": [
+        "No admission price or opening time verified"
+      ]
+    },
+    {
+      "source_id": "src_dubai_mall",
+      "publisher": "Dubai Department of Economy and Tourism / Visit Dubai",
+      "origin": "official_page",
+      "url": "https://www.visitdubai.com/en/places-to-visit/dubai-mall",
+      "retrieved_at": "2026-12-19T18:24:17.875317+00:00",
+      "license_or_usage_note": "Public-page factual review with attribution and source link. No open reuse licence established; do not redistribute page text or images.",
+      "reviewed_fields": [
+        "Mall identity; opens 10:00 daily; venue and attraction hours differ"
+      ],
+      "limitations": [
+        "Retail purchases, aquarium, cinema and ice rink excluded"
+      ]
+    },
+    {
+      "source_id": "src_frame",
+      "publisher": "Dubai Municipality / Dubai Frame",
+      "origin": "official_page",
+      "url": "https://www.dubaiframe.ae/en",
+      "retrieved_at": "2026-12-19T18:24:18.899784+00:00",
+      "license_or_usage_note": "Public-page factual review with attribution and source link. No open reuse licence established; do not redistribute page text or images.",
+      "reviewed_fields": [
+        "Landmark identity and official booking links"
+      ],
+      "limitations": [
+        "No ticket amount or operating hours verified; discovery-only"
+      ]
+    },
+    {
+      "source_id": "src_museum_future",
+      "publisher": "Museum of the Future",
+      "origin": "official_page",
+      "url": "https://museumofthefuture.ae/en",
+      "retrieved_at": "2026-12-19T18:22:56.939711+00:00",
+      "license_or_usage_note": "Public-page factual review with attribution and source link. No open reuse licence established; do not redistribute page text or images.",
+      "reviewed_fields": [
+        "Temporary exhibition closure"
+      ],
+      "limitations": [
+        "Reopening date unknown; retail is not exhibition access"
+      ]
+    },
+    {
+      "source_id": "src_al_fanar_menu",
+      "publisher": "Al Fanar Restaurant and Cafe",
+      "origin": "official_page",
+      "url": "https://www.alfanarrestaurant.com/menu",
+      "retrieved_at": "2026-12-19T18:23:00.680595+00:00",
+      "license_or_usage_note": "Public-page factual review with attribution and source link. No open reuse licence established; do not redistribute page text or images.",
+      "reviewed_fields": [
+        "Al Barsha Pond Park default menu: eggs on toast AED 22, shakshooka AED 42, salad AED 38, sea bream AED 82, shrimp biryani AED 78, Legaimat AED 28"
+      ],
+      "limitations": [
+        "Other branch prices not inferred; no market-price items, from prices, catering or promotions used; final fees unknown"
+      ]
+    },
+    {
+      "source_id": "src_premier_rooms",
+      "publisher": "Premier Inn Middle East",
+      "origin": "official_page",
+      "url": "https://mena.premierinn.com/en/our-rooms/",
+      "retrieved_at": "2026-12-19T18:22:59.139686+00:00",
+      "license_or_usage_note": "Public-page factual review with attribution and source link. No open reuse licence established; do not redistribute page text or images.",
+      "reviewed_fields": [
+        "Double and twin rooms: maximum two adults"
+      ],
+      "limitations": [
+        "No dated room quote or fee sample obtained"
+      ]
+    },
+    {
+      "source_id": "src_premier_directory",
+      "publisher": "Premier Inn Middle East",
+      "origin": "official_page",
+      "url": "https://mena.premierinn.com/en/hotel-directory/dubai/",
+      "retrieved_at": "2026-12-19T18:24:18.449160+00:00",
+      "license_or_usage_note": "Public-page factual review with attribution and source link. No open reuse licence established; do not redistribute page text or images.",
+      "reviewed_fields": [
+        "Dubai hotel directory and hotel context"
+      ],
+      "limitations": [
+        "No prices verified; proximity is not routing evidence"
+      ]
+    },
+    {
+      "source_id": "src_rta_nol",
+      "publisher": "Roads and Transport Authority Dubai",
+      "origin": "official_page",
+      "url": "https://www.rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares",
+      "retrieved_at": "2026-12-19T18:23:00.134298+00:00",
+      "license_or_usage_note": "Public-page factual review with attribution and source link. No open reuse licence established; do not redistribute page text or images.",
+      "reviewed_fields": [
+        "Regular Silver fares AED 3/5/7.50; regular Red fares AED 4/6/8.50; zones and 30-minute inter-mode transfer condition"
+      ],
+      "limitations": [
+        "No fare cap, concession or guaranteed route zones inferred"
+      ]
+    },
+    {
+      "source_id": "src_rta_products",
+      "publisher": "Roads and Transport Authority Dubai",
+      "origin": "official_page",
+      "url": "https://www.rta.ae/wps/portal/rta/ae/public-transport/nol/choose-nol",
+      "retrieved_at": "2026-12-19T18:28:19.790502+00:00",
+      "license_or_usage_note": "Public-page factual review with attribution and source link. No open reuse licence established; do not redistribute page text or images.",
+      "reviewed_fields": [
+        "Silver card AED 25 including AED 19 credit; Red ticket AED 2; maximum 10 single journeys or 5 daily passes"
+      ],
+      "limitations": [
+        "Stored credit is not an acquisition expense; cash-outlay floor must be handled separately for Silver"
+      ]
+    },
+    {
+      "source_id": "src_planning_policy",
+      "publisher": "Dubai AI Travel Planner curated planning policy",
+      "origin": "manual_estimate",
+      "retrieved_at": "2026-12-19T18:30:04.409634+00:00",
+      "license_or_usage_note": "Project-authored planning assumptions; no claim of operator verification.",
+      "reviewed_fields": [
+        "Visit-duration, daytime-window, route, food-composition and provisional room/fee allowance methods"
+      ],
+      "limitations": [
+        "Hotel prices are scenario allowances, not sampled market bands. Taxi and route estimates are manual, not tariffs or navigation."
+      ]
+    }
+  ]
+}
