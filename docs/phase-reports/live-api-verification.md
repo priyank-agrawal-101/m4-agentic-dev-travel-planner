@@ -78,7 +78,7 @@ passing evidence across the main evaluation and isolated retry. The complete tes
 round used **36 model calls**, including the original profile and failed/retried case;
 every run stayed within the 12-call/two-revision/90-active-second bounds.
 
-Observed optional-reasoner unavailability and a free-provider quota failure remain
+Observed optional-reasoner unavailability and a provider quota failure remain
 material release considerations. Use the explicit deployment profile and verify
 account capacity for intended traffic. These serial, paced checks establish working
 flows, not production throughput or percentile guarantees. No paid plan, private configuration file, prompt or application-domain rule was
